@@ -1,0 +1,193 @@
+{
+  "id": "edexcel-music-tech-c4-2017-ms-june-2023",
+  "specId": "edexcel-music-tech-c4-2017",
+  "session": "June 2023",
+  "year": 2023,
+  "questions": [
+    {
+      "questionNumber": "1",
+      "topicIds": ["1.4"],
+      "assessmentObjectives": ["AO1"],
+      "maxMarks": 4,
+      "markingType": "point-based",
+      "pointBasedMarks": [
+        {"description": "Identifies near-field monitors for close listening", "marks": 1},
+        {"description": "Describes VU meter characteristics (average reading, slower response)", "marks": 1},
+        {"description": "Describes PPM characteristics (peak reading, faster response)", "marks": 1},
+        {"description": "Explains LUFS as loudness measurement standard", "marks": 1}
+      ],
+      "indicativeContent": ["Near-field monitors", "VU meters", "PPM", "LUFS", "loudness normalisation"],
+      "commandWord": "describe"
+    },
+    {
+      "questionNumber": "2",
+      "topicIds": ["1.2"],
+      "assessmentObjectives": ["AO1", "AO2"],
+      "maxMarks": 8,
+      "markingType": "levels-based",
+      "bandDescriptors": [
+        {
+          "band": 1,
+          "markRange": {"min": 1, "max": 2},
+          "descriptor": "Basic identification of some signal chain components. Little or no understanding of the order or purpose of each stage."
+        },
+        {
+          "band": 2,
+          "markRange": {"min": 3, "max": 4},
+          "descriptor": "Identifies most components in the signal chain. Some understanding of sequencing but with significant errors or omissions. Gain staging may be mentioned but not explained."
+        },
+        {
+          "band": 3,
+          "markRange": {"min": 5, "max": 6},
+          "descriptor": "Accurate signal chain with most components correctly sequenced. Good understanding of A/D and D/A conversion. Some reference to gain staging."
+        },
+        {
+          "band": 4,
+          "markRange": {"min": 7, "max": 8},
+          "descriptor": "Complete and accurate signal path from source to speaker. Clear understanding of gain staging at each point. Balanced/unbalanced connections addressed. Conversion stages fully explained."
+        }
+      ],
+      "indicativeContent": [
+        "Sound source → microphone → preamp/mic pre",
+        "Balanced XLR connection, phantom power if condenser",
+        "Gain staging at preamp level",
+        "A/D converter (sample rate, bit depth)",
+        "Digital signal path through DAW",
+        "D/A converter to monitoring chain",
+        "Amplification to monitors/headphones",
+        "Impedance considerations"
+      ],
+      "commandWord": "explain"
+    },
+    {
+      "questionNumber": "3",
+      "topicIds": ["1.2", "1.3", "1.1"],
+      "assessmentObjectives": ["AO2", "AO3"],
+      "maxMarks": 10,
+      "markingType": "levels-based",
+      "bandDescriptors": [
+        {
+          "band": 1,
+          "markRange": {"min": 1, "max": 3},
+          "descriptor": "Generic recording setup with minimal justification. Little reference to the specific scenario. Signal flow may be incomplete or incorrect."
+        },
+        {
+          "band": 2,
+          "markRange": {"min": 4, "max": 5},
+          "descriptor": "Appropriate equipment choices with some justification. The scenario is partially addressed. Signal flow mostly correct but not fully integrated with the recording context."
+        },
+        {
+          "band": 3,
+          "markRange": {"min": 6, "max": 8},
+          "descriptor": "Well-reasoned equipment and setup choices that respond to the specific scenario. Good integration of mic choice, signal flow, and acoustic considerations. Clear justification throughout."
+        },
+        {
+          "band": 4,
+          "markRange": {"min": 9, "max": 10},
+          "descriptor": "Excellent scenario-specific response demonstrating deep practical understanding. Complete signal chain with justified choices at every stage. Acoustic treatment and room considerations fully integrated. Professional-level reasoning."
+        }
+      ],
+      "indicativeContent": [
+        "Microphone choice justified by source characteristics",
+        "Polar pattern matched to recording environment",
+        "Acoustic considerations for the specific room/scenario",
+        "Complete signal flow from source through to monitoring",
+        "Gain staging appropriate for the scenario",
+        "Stereo technique choice if applicable, with justification"
+      ],
+      "commandWord": "evaluate"
+    },
+    {
+      "questionNumber": "4",
+      "topicIds": ["2.1"],
+      "assessmentObjectives": ["AO1", "AO2"],
+      "maxMarks": 6,
+      "markingType": "point-based",
+      "pointBasedMarks": [
+        {"description": "Describes parametric EQ (frequency, gain, Q)", "marks": 1},
+        {"description": "Describes graphic EQ (fixed frequency bands)", "marks": 1},
+        {"description": "Describes shelving EQ (boost/cut above/below frequency)", "marks": 1},
+        {"description": "Explains corrective EQ use (removing problems)", "marks": 1},
+        {"description": "Explains creative EQ use (shaping tone)", "marks": 1},
+        {"description": "Practical example of EQ application", "marks": 1}
+      ],
+      "indicativeContent": ["Parametric EQ", "graphic EQ", "shelving", "high-pass filter", "corrective", "creative"],
+      "commandWord": "describe"
+    },
+    {
+      "questionNumber": "5",
+      "topicIds": ["3.1", "3.2"],
+      "assessmentObjectives": ["AO3", "AO4"],
+      "maxMarks": 12,
+      "markingType": "levels-based",
+      "bandDescriptors": [
+        {
+          "band": 1,
+          "markRange": {"min": 1, "max": 3},
+          "descriptor": "Superficial description of production features. No evaluation or analysis. Limited technical vocabulary. No reference to context."
+        },
+        {
+          "band": 2,
+          "markRange": {"min": 4, "max": 6},
+          "descriptor": "Describes production techniques with some accuracy. Attempts analysis but largely descriptive. Some technical vocabulary. Limited contextual awareness."
+        },
+        {
+          "band": 3,
+          "markRange": {"min": 7, "max": 9},
+          "descriptor": "Analyses production decisions with good use of technical vocabulary. Some evaluation of effectiveness. References to genre conventions or historical context."
+        },
+        {
+          "band": 4,
+          "markRange": {"min": 10, "max": 12},
+          "descriptor": "Perceptive evaluation of production decisions. Excellent technical vocabulary deployed in service of argument. Strong connections between techniques, artistic intent, genre conventions, and historical context. Well-structured critical argument."
+        }
+      ],
+      "indicativeContent": [
+        "Specific production techniques identified accurately",
+        "Connection between techniques and artistic intent",
+        "Genre conventions referenced and understood",
+        "Historical context of production approach",
+        "Evaluation of effectiveness of production decisions",
+        "Comparison with other productions where relevant"
+      ],
+      "commandWord": "evaluate"
+    },
+    {
+      "questionNumber": "6",
+      "topicIds": ["2.2", "2.4"],
+      "assessmentObjectives": ["AO2", "AO3"],
+      "maxMarks": 8,
+      "markingType": "levels-based",
+      "bandDescriptors": [
+        {
+          "band": 1,
+          "markRange": {"min": 1, "max": 2},
+          "descriptor": "Basic awareness of dynamics processing. Little understanding of application in mixing context."
+        },
+        {
+          "band": 2,
+          "markRange": {"min": 3, "max": 4},
+          "descriptor": "Describes compression/dynamics parameters. Some understanding of application but limited practical context."
+        },
+        {
+          "band": 3,
+          "markRange": {"min": 5, "max": 6},
+          "descriptor": "Good understanding of dynamics in mixing. Can explain bus routing and parallel techniques. Practical applications discussed."
+        },
+        {
+          "band": 4,
+          "markRange": {"min": 7, "max": 8},
+          "descriptor": "Excellent understanding of advanced mixing techniques including parallel processing, sidechain applications, and bus routing. Clear practical reasoning."
+        }
+      ],
+      "indicativeContent": [
+        "Compression parameters and their effect",
+        "Parallel compression technique and purpose",
+        "Bus routing for grouped processing",
+        "Sidechain compression applications",
+        "Automation in the mixing process"
+      ],
+      "commandWord": "analyse"
+    }
+  ]
+}

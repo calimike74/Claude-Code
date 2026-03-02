@@ -1,0 +1,53 @@
+[
+  {
+    "id": "edexcel-music-tech-c4-2017-gb-june-2021",
+    "specId": "edexcel-music-tech-c4-2017",
+    "session": "June 2021",
+    "year": 2021,
+    "totalMarks": 70,
+    "boundaries": [
+      {"grade": "A*", "rawMark": 58},
+      {"grade": "A", "rawMark": 50},
+      {"grade": "B", "rawMark": 42},
+      {"grade": "C", "rawMark": 34},
+      {"grade": "D", "rawMark": 27},
+      {"grade": "E", "rawMark": 20}
+    ],
+    "meanMark": 34.2,
+    "standardDeviation": 12.1
+  },
+  {
+    "id": "edexcel-music-tech-c4-2017-gb-june-2022",
+    "specId": "edexcel-music-tech-c4-2017",
+    "session": "June 2022",
+    "year": 2022,
+    "totalMarks": 70,
+    "boundaries": [
+      {"grade": "A*", "rawMark": 56},
+      {"grade": "A", "rawMark": 48},
+      {"grade": "B", "rawMark": 41},
+      {"grade": "C", "rawMark": 34},
+      {"grade": "D", "rawMark": 27},
+      {"grade": "E", "rawMark": 20}
+    ],
+    "meanMark": 35.8,
+    "standardDeviation": 11.8
+  },
+  {
+    "id": "edexcel-music-tech-c4-2017-gb-june-2023",
+    "specId": "edexcel-music-tech-c4-2017",
+    "session": "June 2023",
+    "year": 2023,
+    "totalMarks": 70,
+    "boundaries": [
+      {"grade": "A*", "rawMark": 55},
+      {"grade": "A", "rawMark": 47},
+      {"grade": "B", "rawMark": 40},
+      {"grade": "C", "rawMark": 33},
+      {"grade": "D", "rawMark": 26},
+      {"grade": "E", "rawMark": 19}
+    ],
+    "meanMark": 33.5,
+    "standardDeviation": 12.4
+  }
+]

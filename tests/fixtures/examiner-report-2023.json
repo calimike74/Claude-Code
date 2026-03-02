@@ -1,0 +1,123 @@
+{
+  "id": "edexcel-music-tech-c4-2017-report-june-2023",
+  "specId": "edexcel-music-tech-c4-2017",
+  "session": "June 2023",
+  "year": 2023,
+  "candidateCount": 2340,
+  "overallCommentary": "A broadly similar pattern to previous years. Signal flow questions continue to produce the lowest facility rates on the paper. The examining team notes that the advice given in previous reports about signal flow and analytical writing does not appear to have been widely acted upon by centres.",
+  "questionPerformances": [
+    {
+      "questionNumber": "1",
+      "topicIds": ["1.4"],
+      "assessmentObjectives": ["AO1"],
+      "maxMarks": 4,
+      "meanMark": 2.9,
+      "facilityRate": 0.55,
+      "commonErrors": ["Confusing VU and PPM characteristics", "LUFS not understood"],
+      "examinerCommentary": "Monitoring and metering knowledge was adequate but not detailed.",
+      "strengthsNoted": ["Most could identify near-field monitors"],
+      "weaknessesNoted": ["LUFS and loudness standards poorly understood"]
+    },
+    {
+      "questionNumber": "2",
+      "topicIds": ["1.2"],
+      "assessmentObjectives": ["AO1", "AO2"],
+      "maxMarks": 8,
+      "meanMark": 3.0,
+      "facilityRate": 0.26,
+      "commonErrors": [
+        "Gain staging not mentioned",
+        "A/D conversion placed incorrectly in chain",
+        "Balanced vs unbalanced connections not understood",
+        "Cannot explain why signal flow order matters"
+      ],
+      "examinerCommentary": "For the third consecutive year, signal flow remains the weakest area on this paper. The examining team is concerned that centres are not dedicating sufficient teaching time to this fundamental concept. Candidates must understand not just the names of equipment in a signal chain but WHY the order matters and what happens at each gain stage.",
+      "strengthsNoted": ["Marginal improvement in A/D conversion awareness"],
+      "weaknessesNoted": [
+        "Gain staging understanding critically weak",
+        "Signal chain sequencing still poor",
+        "Balanced/unbalanced connections not understood",
+        "Third year of consistently poor performance"
+      ]
+    },
+    {
+      "questionNumber": "3",
+      "topicIds": ["1.2", "1.3", "1.1"],
+      "assessmentObjectives": ["AO2", "AO3"],
+      "maxMarks": 10,
+      "meanMark": 3.5,
+      "facilityRate": 0.22,
+      "commonErrors": [
+        "Cookie-cutter answers that ignore the specific scenario",
+        "No consideration of acoustic environment",
+        "Signal flow described generically without connecting to the recording task",
+        "Microphone choice not justified in terms of source characteristics"
+      ],
+      "examinerCommentary": "The scenario-based recording setup question produced the lowest facility rate on the paper for the third consecutive year. The examining team strongly reiterates: candidates must be taught to apply their knowledge to specific scenarios, not just recall generic signal chains. The best answers demonstrated clear understanding of how room acoustics, source characteristics, microphone selection, and signal routing interact in practice.",
+      "strengthsNoted": ["A small number of excellent responses showing practical insight"],
+      "weaknessesNoted": [
+        "Scenario-specific application almost absent",
+        "Signal flow and mic selection treated as unrelated topics",
+        "Acoustic treatment knowledge not applied to recording scenarios",
+        "Lowest facility rate on paper for third consecutive year"
+      ]
+    },
+    {
+      "questionNumber": "4",
+      "topicIds": ["2.1"],
+      "assessmentObjectives": ["AO1", "AO2"],
+      "maxMarks": 6,
+      "meanMark": 4.2,
+      "facilityRate": 0.58,
+      "commonErrors": ["Parametric EQ parameters described inaccurately"],
+      "examinerCommentary": "EQ questions continue to be well answered.",
+      "strengthsNoted": ["Strong knowledge of EQ types and applications"],
+      "weaknessesNoted": ["Minor imprecision in parametric EQ descriptions"]
+    },
+    {
+      "questionNumber": "5",
+      "topicIds": ["3.1", "3.2"],
+      "assessmentObjectives": ["AO3", "AO4"],
+      "maxMarks": 12,
+      "meanMark": 5.2,
+      "facilityRate": 0.30,
+      "commonErrors": [
+        "Descriptive rather than evaluative responses",
+        "No connection between production techniques and artistic intent",
+        "Historical context absent",
+        "Comparative analysis superficial"
+      ],
+      "examinerCommentary": "The extended analytical response continues to be the most discriminating question. Centres must dedicate teaching time to developing evaluative and analytical writing skills specifically in the context of production analysis. Knowing the technical vocabulary is necessary but not sufficient — candidates must learn to construct arguments about WHY production decisions were made.",
+      "strengthsNoted": ["Technical vocabulary usage improving year on year"],
+      "weaknessesNoted": [
+        "Analytical depth remains insufficient",
+        "Evaluation skills not developing",
+        "Production context and artistic intent ignored"
+      ]
+    },
+    {
+      "questionNumber": "6",
+      "topicIds": ["2.2", "2.4"],
+      "assessmentObjectives": ["AO2", "AO3"],
+      "maxMarks": 8,
+      "meanMark": 4.5,
+      "facilityRate": 0.42,
+      "commonErrors": ["Parallel compression purpose not understood"],
+      "examinerCommentary": "Mixing techniques reasonably well understood at a basic level.",
+      "strengthsNoted": ["Good grasp of compression parameters"],
+      "weaknessesNoted": ["Advanced routing concepts (parallel processing) weak"]
+    }
+  ],
+  "recurringThemes": [
+    "Signal flow in recording environments is persistently the weakest area — third consecutive year",
+    "Analytical and evaluative writing skills remain underdeveloped",
+    "Scenario-based application of knowledge is significantly weaker than pure recall",
+    "Advice from previous examiner reports does not appear to be widely implemented"
+  ],
+  "adviceToTeachers": [
+    "Centres should ensure that candidates can trace a complete signal path from source to speaker, including all conversion stages",
+    "More time should be dedicated to practising evaluation and analysis style questions under timed conditions",
+    "Candidates must be taught to apply knowledge to specific scenarios — generic recall is insufficient for the higher mark bands",
+    "Centres are strongly encouraged to read and act upon the advice given in previous examiner reports"
+  ]
+}

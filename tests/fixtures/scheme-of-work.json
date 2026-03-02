@@ -1,0 +1,280 @@
+{
+  "id": "sow-music-tech-c4-2024",
+  "specId": "edexcel-music-tech-c4-2017",
+  "title": "A Level Music Technology Component 4 Scheme of Work",
+  "academicYear": "2024-2025",
+  "totalWeeks": 30,
+  "lessonsPerWeek": 1,
+  "lessons": [
+    {
+      "id": "L01",
+      "weekNumber": 1,
+      "title": "Introduction to the recording studio",
+      "topicIds": ["1.1"],
+      "assessmentObjectives": ["AO1"],
+      "learningObjectives": ["Identify key features of a recording studio", "Understand control room vs live room"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L02",
+      "weekNumber": 2,
+      "title": "Acoustic treatment",
+      "topicIds": ["1.1"],
+      "assessmentObjectives": ["AO1"],
+      "learningObjectives": ["Understand absorption, reflection, and diffusion", "Know common acoustic treatment materials"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L03",
+      "weekNumber": 3,
+      "title": "Signal flow basics",
+      "topicIds": ["1.2"],
+      "assessmentObjectives": ["AO1"],
+      "learningObjectives": ["Trace basic signal flow from mic to speaker"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L04",
+      "weekNumber": 4,
+      "title": "Signal flow — conversion and gain staging",
+      "topicIds": ["1.2"],
+      "assessmentObjectives": ["AO1", "AO2"],
+      "learningObjectives": ["Understand A/D and D/A conversion", "Explain gain staging principles"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L05",
+      "weekNumber": 5,
+      "title": "Microphone types",
+      "topicIds": ["1.3"],
+      "assessmentObjectives": ["AO1"],
+      "learningObjectives": ["Know dynamic, condenser, and ribbon microphones", "Understand polar patterns"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L06",
+      "weekNumber": 6,
+      "title": "Stereo microphone techniques",
+      "topicIds": ["1.3"],
+      "assessmentObjectives": ["AO1", "AO2"],
+      "learningObjectives": ["Understand XY, AB, and mid-side techniques"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L07",
+      "weekNumber": 7,
+      "title": "Monitoring and metering",
+      "topicIds": ["1.4"],
+      "assessmentObjectives": ["AO1"],
+      "learningObjectives": ["Understand monitoring types", "Know VU, PPM, and LUFS metering"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L08",
+      "weekNumber": 8,
+      "title": "Equalisation fundamentals",
+      "topicIds": ["2.1"],
+      "assessmentObjectives": ["AO1"],
+      "learningObjectives": ["Know types of EQ", "Understand frequency ranges"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L09",
+      "weekNumber": 9,
+      "title": "EQ in practice",
+      "topicIds": ["2.1"],
+      "assessmentObjectives": ["AO1", "AO2"],
+      "learningObjectives": ["Apply corrective and creative EQ", "Understand Q factor and bandwidth"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L10",
+      "weekNumber": 10,
+      "title": "Compression and limiting",
+      "topicIds": ["2.2"],
+      "assessmentObjectives": ["AO1"],
+      "learningObjectives": ["Understand compressor parameters", "Know the difference between compression and limiting"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L11",
+      "weekNumber": 11,
+      "title": "Advanced dynamics",
+      "topicIds": ["2.2"],
+      "assessmentObjectives": ["AO1", "AO2"],
+      "learningObjectives": ["Understand expansion, gating, sidechain", "Apply dynamics in mixing contexts"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L12",
+      "weekNumber": 12,
+      "title": "Reverb and delay",
+      "topicIds": ["2.3"],
+      "assessmentObjectives": ["AO1"],
+      "learningObjectives": ["Know reverb types and parameters", "Understand delay and its applications"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L13",
+      "weekNumber": 13,
+      "title": "Modulation effects",
+      "topicIds": ["2.3"],
+      "assessmentObjectives": ["AO1", "AO2"],
+      "learningObjectives": ["Understand chorus, flanger, phaser"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L14",
+      "weekNumber": 14,
+      "title": "Mixing techniques",
+      "topicIds": ["2.4"],
+      "assessmentObjectives": ["AO2"],
+      "learningObjectives": ["Understand balance, panning, spatial placement"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L15",
+      "weekNumber": 15,
+      "title": "Automation and routing",
+      "topicIds": ["2.4"],
+      "assessmentObjectives": ["AO2", "AO3"],
+      "learningObjectives": ["Understand automation", "Know bus routing and parallel processing"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L16",
+      "weekNumber": 16,
+      "title": "Production analysis 1 — Techniques and vocabulary",
+      "topicIds": ["3.1"],
+      "assessmentObjectives": ["AO3"],
+      "learningObjectives": ["Develop critical listening skills", "Build production analysis vocabulary"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L17",
+      "weekNumber": 17,
+      "title": "Production analysis 2 — Genre conventions",
+      "topicIds": ["3.1", "3.2"],
+      "assessmentObjectives": ["AO3", "AO4"],
+      "learningObjectives": ["Understand genre-specific production conventions", "Compare productions across genres"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L18",
+      "weekNumber": 18,
+      "title": "Production history",
+      "topicIds": ["3.2"],
+      "assessmentObjectives": ["AO1", "AO4"],
+      "learningObjectives": ["Understand evolution of recording technology", "Know landmark productions"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L19",
+      "weekNumber": 19,
+      "title": "Health and safety in the studio",
+      "topicIds": ["4.1"],
+      "assessmentObjectives": ["AO1"],
+      "learningObjectives": ["Know safe working practices", "Understand hearing protection and electrical safety"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L20",
+      "weekNumber": 20,
+      "title": "Session management",
+      "topicIds": ["4.2"],
+      "assessmentObjectives": ["AO2"],
+      "learningObjectives": ["Understand file management and session setup", "Know backup procedures"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L21",
+      "weekNumber": 21,
+      "title": "Revision — Recording environment",
+      "topicIds": ["1.1", "1.2", "1.3"],
+      "assessmentObjectives": ["AO1", "AO2"],
+      "learningObjectives": ["Review recording environment topics"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L22",
+      "weekNumber": 22,
+      "title": "Revision — Mixing and processing",
+      "topicIds": ["2.1", "2.2", "2.3", "2.4"],
+      "assessmentObjectives": ["AO1", "AO2"],
+      "learningObjectives": ["Review mixing and processing topics"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L23",
+      "weekNumber": 23,
+      "title": "Exam technique — Short answer questions",
+      "topicIds": ["1.1", "1.2", "1.3", "1.4", "2.1", "2.2"],
+      "assessmentObjectives": ["AO1"],
+      "learningObjectives": ["Practise point-based questions under timed conditions"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L24",
+      "weekNumber": 24,
+      "title": "Exam technique — Extended writing",
+      "topicIds": ["3.1", "3.2"],
+      "assessmentObjectives": ["AO3", "AO4"],
+      "learningObjectives": ["Practise evaluation and analysis questions"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L25",
+      "weekNumber": 25,
+      "title": "Past paper practice 1",
+      "topicIds": ["1.1", "1.2", "1.3", "2.1", "2.2"],
+      "assessmentObjectives": ["AO1", "AO2"],
+      "learningObjectives": ["Complete and review past paper under timed conditions"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L26",
+      "weekNumber": 26,
+      "title": "Past paper practice 2",
+      "topicIds": ["2.3", "2.4", "3.1", "3.2"],
+      "assessmentObjectives": ["AO2", "AO3", "AO4"],
+      "learningObjectives": ["Complete and review past paper under timed conditions"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L27",
+      "weekNumber": 27,
+      "title": "Targeted revision — Weak areas",
+      "topicIds": ["1.2", "3.1"],
+      "assessmentObjectives": ["AO1", "AO2", "AO3"],
+      "learningObjectives": ["Focus on areas of weakness identified from mock exams"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L28",
+      "weekNumber": 28,
+      "title": "Mock exam",
+      "topicIds": ["1.1", "1.2", "1.3", "1.4", "2.1", "2.2", "2.3", "2.4", "3.1", "3.2", "4.1", "4.2"],
+      "assessmentObjectives": ["AO1", "AO2", "AO3", "AO4"],
+      "learningObjectives": ["Complete full mock paper under exam conditions"],
+      "durationMinutes": 90
+    },
+    {
+      "id": "L29",
+      "weekNumber": 29,
+      "title": "Mock exam review and feedback",
+      "topicIds": ["1.1", "1.2", "1.3", "1.4", "2.1", "2.2", "2.3", "2.4", "3.1", "3.2"],
+      "assessmentObjectives": ["AO1", "AO2", "AO3", "AO4"],
+      "learningObjectives": ["Review mock exam performance", "Identify final areas for improvement"],
+      "durationMinutes": 60
+    },
+    {
+      "id": "L30",
+      "weekNumber": 30,
+      "title": "Final revision and exam preparation",
+      "topicIds": ["1.1", "1.2", "1.3", "1.4", "2.1", "2.2", "2.3", "2.4", "3.1", "3.2", "4.1", "4.2"],
+      "assessmentObjectives": ["AO1", "AO2", "AO3", "AO4"],
+      "learningObjectives": ["Final preparation for the exam"],
+      "durationMinutes": 60
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "edexcel-music-tech-c4-2017",
+  "board": "Pearson Edexcel",
+  "qualification": "A Level",
+  "subject": "Music Technology",
+  "component": "Component 4: Recording and Production",
+  "year": "2017",
+  "totalMarks": 70,
+  "duration": "1 hour 30 minutes",
+  "assessmentObjectives": [
+    {
+      "id": "AO1",
+      "description": "Demonstrate knowledge and understanding of music technology concepts, equipment and techniques",
+      "weightingPercent": 30
+    },
+    {
+      "id": "AO2",
+      "description": "Apply knowledge and understanding of music technology in practical and theoretical contexts",
+      "weightingPercent": 30
+    },
+    {
+      "id": "AO3",
+      "description": "Analyse and evaluate the use of music technology in the creation of music",
+      "weightingPercent": 25
+    },
+    {
+      "id": "AO4",
+      "description": "Make connections between music technology concepts and their application in professional practice",
+      "weightingPercent": 15
+    }
+  ],
+  "contentAreas": [
+    {
+      "id": "area-1",
+      "title": "Recording Environment and Signal Flow",
+      "description": "Understanding of the recording studio environment, signal paths, and the technical considerations for capturing sound",
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Studio layout and acoustic treatment",
+          "description": "Knowledge of control room and live room design, acoustic treatment materials, reflection, absorption, and diffusion",
+          "assessmentObjectives": ["AO1", "AO2"],
+          "keywords": ["acoustic treatment", "absorption", "diffusion", "reflection", "dead room", "live room", "control room"]
+        },
+        {
+          "id": "1.2",
+          "title": "Signal flow in the recording environment",
+          "description": "Understanding the complete signal path from sound source through microphone, preamp, A/D conversion, DAW, D/A conversion, to monitoring",
+          "assessmentObjectives": ["AO1", "AO2", "AO3"],
+          "keywords": ["signal flow", "gain staging", "A/D conversion", "D/A conversion", "preamp", "impedance", "balanced", "unbalanced"]
+        },
+        {
+          "id": "1.3",
+          "title": "Microphone types and techniques",
+          "description": "Dynamic, condenser, and ribbon microphones; polar patterns; stereo miking techniques; proximity effect",
+          "assessmentObjectives": ["AO1", "AO2"],
+          "keywords": ["dynamic", "condenser", "ribbon", "cardioid", "omnidirectional", "figure-of-8", "XY", "AB", "mid-side", "proximity effect"]
+        },
+        {
+          "id": "1.4",
+          "title": "Monitoring and metering",
+          "description": "Near-field and far-field monitors, headphone monitoring, VU meters, PPM, LUFS, gain structure",
+          "assessmentObjectives": ["AO1", "AO3"],
+          "keywords": ["near-field", "far-field", "VU", "PPM", "LUFS", "headroom", "monitoring"]
+        }
+      ]
+    },
+    {
+      "id": "area-2",
+      "title": "Mixing and Processing",
+      "description": "The tools and techniques used in the mixing process",
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Equalisation",
+          "description": "Types of EQ, frequency ranges, corrective and creative EQ, filter types",
+          "assessmentObjectives": ["AO1", "AO2", "AO3"],
+          "keywords": ["parametric", "graphic", "shelving", "high-pass", "low-pass", "Q factor", "bandwidth", "frequency"]
+        },
+        {
+          "id": "2.2",
+          "title": "Dynamic processing",
+          "description": "Compressors, limiters, expanders, gates; attack, release, threshold, ratio, knee",
+          "assessmentObjectives": ["AO1", "AO2", "AO3"],
+          "keywords": ["compression", "limiting", "expansion", "gating", "threshold", "ratio", "attack", "release", "knee", "sidechain"]
+        },
+        {
+          "id": "2.3",
+          "title": "Time-based effects",
+          "description": "Reverb types and parameters, delay, chorus, flanger, phaser",
+          "assessmentObjectives": ["AO1", "AO2"],
+          "keywords": ["reverb", "delay", "chorus", "flanger", "phaser", "pre-delay", "decay", "wet/dry", "feedback"]
+        },
+        {
+          "id": "2.4",
+          "title": "Mixing techniques and automation",
+          "description": "Balance, panning, spatial placement, automation, bus routing, parallel processing",
+          "assessmentObjectives": ["AO2", "AO3", "AO4"],
+          "keywords": ["panning", "automation", "bus", "auxiliary", "parallel", "send", "insert", "stereo field"]
+        }
+      ]
+    },
+    {
+      "id": "area-3",
+      "title": "Production Analysis",
+      "description": "Critical listening and analysis of recorded music productions",
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Critical listening and production analysis",
+          "description": "Identifying production techniques in commercial recordings, evaluating mix decisions, comparing production approaches across genres",
+          "assessmentObjectives": ["AO3", "AO4"],
+          "keywords": ["critical listening", "production analysis", "mix decisions", "genre conventions", "sonic characteristics"]
+        },
+        {
+          "id": "3.2",
+          "title": "Historical and contemporary production practices",
+          "description": "Evolution of recording technology, landmark productions, genre-specific production conventions",
+          "assessmentObjectives": ["AO1", "AO3", "AO4"],
+          "keywords": ["analogue", "digital", "tape", "landmark recordings", "production history", "genre conventions"]
+        }
+      ]
+    },
+    {
+      "id": "area-4",
+      "title": "Professional Practice",
+      "description": "The professional context of music production",
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "Health and safety in the studio",
+          "description": "Safe working practices, hearing protection, electrical safety, risk assessment",
+          "assessmentObjectives": ["AO1"],
+          "keywords": ["health and safety", "hearing protection", "dB SPL", "PAT testing", "risk assessment"]
+        },
+        {
+          "id": "4.2",
+          "title": "Session management and workflow",
+          "description": "File management, session setup, track naming conventions, backup procedures, client communication",
+          "assessmentObjectives": ["AO2", "AO4"],
+          "keywords": ["session management", "file management", "backup", "naming conventions", "workflow"]
+        }
+      ]
+    }
+  ],
+  "commandWords": {
+    "describe": "Set out the main characteristics of something",
+    "explain": "Set out the purposes or reasons for something, with supporting evidence",
+    "analyse": "Break down a topic or issue to identify the key components and examine how they relate to each other",
+    "evaluate": "Make a qualitative judgement, weighing up strengths and limitations, reaching a supported conclusion",
+    "compare": "Identify similarities and differences between two or more items",
+    "justify": "Give reasons to support a particular view or course of action"
+  }
+}
