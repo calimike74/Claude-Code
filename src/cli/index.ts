@@ -5,6 +5,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { readFileSync, existsSync } from "fs";
 import { resolve } from "path";
 import { CurriculumAgent, CurriculumContext } from "../agent/curriculum-agent.js";
+import { PastoralAgent, PastoralContext } from "../agent/pastoral-agent.js";
 import { SpecParser } from "../ingest/spec-parser.js";
 import { ReportParser } from "../ingest/report-parser.js";
 import { MarkSchemeParser } from "../ingest/mark-scheme-parser.js";
@@ -13,15 +14,16 @@ import { SchemeOfWork, SchemeOfWorkSchema } from "../models/scheme-of-work.js";
 import { ExamSpecSchema } from "../models/spec.js";
 import { ExaminerReportSchema } from "../models/examiner-report.js";
 import { PaperMarkSchemeSchema } from "../models/mark-scheme.js";
+import { PastoralDatasetSchema } from "../models/pastoral.js";
 
 const program = new Command();
 
 program
   .name("exam-agent")
   .description(
-    "AI curriculum agent that cross-references exam specs, examiner reports, grade boundaries, and mark schemes to provide curriculum-level planning intelligence."
+    "AI-powered school intelligence agent for curriculum planning and pastoral care."
   )
-  .version("0.1.0");
+  .version("0.2.0");
 
 program
   .command("analyze")
@@ -163,6 +165,230 @@ program
     const report = await parser.parse(rawText, options.specId);
     console.log(JSON.stringify(report, null, 2));
   });
+
+// --- Pastoral commands ---
+
+program
+  .command("pastoral")
+  .description("Run full pastoral pattern detection and generate concern notes")
+  .requiredOption("--data <path>", "Path to pastoral dataset JSON file")
+  .option("--date <date>", "Reference date (ISO format, defaults to today)")
+  .option("--format <format>", "Output format: text, json", "text")
+  .action(async (options) => {
+    const client = new Anthropic();
+
+    const rawData = JSON.parse(readFileSync(resolve(options.data), "utf-8"));
+    const dataset = PastoralDatasetSchema.parse(rawData);
+
+    const context: PastoralContext = {
+      dataset,
+      referenceDate: options.date,
+    };
+
+    const agent = new PastoralAgent(client, context);
+
+    console.log("Running pastoral pattern detection...\n");
+    const advisory = await agent.runAdvisory();
+
+    if (options.format === "json") {
+      // Convert Map to object for JSON serialization
+      const jsonAdvisory = {
+        ...advisory,
+        suggestedInterventions: Object.fromEntries(advisory.suggestedInterventions),
+      };
+      console.log(JSON.stringify(jsonAdvisory, null, 2));
+    } else {
+      printPastoralAdvisory(advisory);
+    }
+  });
+
+program
+  .command("pastoral-follow-up")
+  .description("Run agentic follow-through: check if interventions were logged and if students improved")
+  .requiredOption("--data <path>", "Path to pastoral dataset JSON file")
+  .option("--date <date>", "Reference date (ISO format, defaults to today)")
+  .option("--format <format>", "Output format: text, json", "text")
+  .action(async (options) => {
+    const client = new Anthropic();
+
+    const rawData = JSON.parse(readFileSync(resolve(options.data), "utf-8"));
+    const dataset = PastoralDatasetSchema.parse(rawData);
+
+    const context: PastoralContext = {
+      dataset,
+      referenceDate: options.date,
+    };
+
+    const agent = new PastoralAgent(client, context);
+
+    console.log("Running pastoral follow-through check...\n");
+    const result = await agent.followThrough();
+
+    if (options.format === "json") {
+      console.log(JSON.stringify(result, null, 2));
+    } else {
+      printFollowThrough(result);
+    }
+  });
+
+program
+  .command("pastoral-ask")
+  .description("Ask a specific pastoral question about the student data")
+  .requiredOption("--data <path>", "Path to pastoral dataset JSON file")
+  .option("--date <date>", "Reference date (ISO format, defaults to today)")
+  .argument("<question>", "The pastoral question to ask")
+  .action(async (question: string, options) => {
+    const client = new Anthropic();
+
+    const rawData = JSON.parse(readFileSync(resolve(options.data), "utf-8"));
+    const dataset = PastoralDatasetSchema.parse(rawData);
+
+    const context: PastoralContext = {
+      dataset,
+      referenceDate: options.date,
+    };
+
+    const agent = new PastoralAgent(client, context);
+    const answer = await agent.ask(question);
+    console.log(answer);
+  });
+
+// --- Print functions ---
+
+function printPastoralAdvisory(advisory: any) {
+  console.log("=".repeat(80));
+  console.log("PASTORAL ADVISORY REPORT");
+  console.log("=".repeat(80));
+  console.log(`\n${advisory.summary}\n`);
+
+  // Year group summary
+  if (advisory.yearGroupSummary.length > 0) {
+    console.log("-".repeat(80));
+    console.log("YEAR GROUP OVERVIEW");
+    console.log("-".repeat(80));
+    for (const yg of advisory.yearGroupSummary) {
+      console.log(
+        `\n  Year ${yg.yearGroup}: ${yg.totalStudents} students | Avg risk: ${yg.averageRiskScore} | Critical: ${yg.criticalCount} | High: ${yg.highCount} | Medium: ${yg.mediumCount}`
+      );
+      if (yg.topConcerns.length > 0) {
+        console.log(`    Top concerns: ${yg.topConcerns.join(", ")}`);
+      }
+    }
+  }
+
+  // Risk profiles (critical and high only for text output)
+  const urgentProfiles = advisory.riskProfiles.filter(
+    (p: any) => p.riskTier === "critical" || p.riskTier === "high"
+  );
+  if (urgentProfiles.length > 0) {
+    console.log(`\n${"-".repeat(80)}`);
+    console.log("STUDENTS REQUIRING ATTENTION");
+    console.log("-".repeat(80));
+    for (const profile of urgentProfiles) {
+      const icon = profile.riskTier === "critical" ? "[!!!]" : "[!!]";
+      console.log(
+        `\n${icon} ${profile.studentName} (Year ${profile.yearGroup}) — Risk: ${profile.riskScore}/100 [${profile.riskTier.toUpperCase()}]`
+      );
+      console.log(`    Trajectory: ${profile.trajectory}`);
+      if (profile.vulnerabilityFlags.length > 0) {
+        console.log(`    Flags: ${profile.vulnerabilityFlags.join(", ")}`);
+      }
+      for (const signal of profile.signals) {
+        console.log(`    - ${signal.description}`);
+        for (const ev of signal.evidence) {
+          console.log(`      * ${ev}`);
+        }
+      }
+    }
+  }
+
+  // New concern notes
+  if (advisory.newConcerns.length > 0) {
+    console.log(`\n${"-".repeat(80)}`);
+    console.log("NEW CONCERN NOTES");
+    console.log("-".repeat(80));
+    for (const concern of advisory.newConcerns) {
+      console.log(
+        `\n  [${concern.severity.toUpperCase()}] → ${concern.recipientRole}`
+      );
+      console.log(`  ${concern.summary}`);
+      if (concern.suggestedActions.length > 0) {
+        console.log(`  Suggested actions:`);
+        for (const action of concern.suggestedActions) {
+          console.log(`    - ${action}`);
+        }
+      }
+    }
+  }
+
+  // Declining students
+  if (advisory.decliningStudents.length > 0) {
+    console.log(`\n${"-".repeat(80)}`);
+    console.log("DECLINING TRAJECTORIES");
+    console.log("-".repeat(80));
+    for (const student of advisory.decliningStudents) {
+      console.log(
+        `  ${student.studentName} (Year ${student.yearGroup}) — Risk: ${student.riskScore} [${student.riskTier}]`
+      );
+    }
+  }
+
+  // Due follow-ups
+  if (advisory.dueFollowUps.length > 0) {
+    console.log(`\n${"-".repeat(80)}`);
+    console.log("FOLLOW-UPS DUE");
+    console.log("-".repeat(80));
+    for (const followUp of advisory.dueFollowUps) {
+      const status = followUp.status === "overdue" ? "OVERDUE" : "Due";
+      console.log(
+        `  [${status}] Intervention ${followUp.interventionId} — scheduled ${followUp.scheduledDate}`
+      );
+    }
+  }
+
+  console.log(`\n${"=".repeat(80)}`);
+}
+
+function printFollowThrough(result: any) {
+  console.log("=".repeat(80));
+  console.log("PASTORAL FOLLOW-THROUGH REPORT");
+  console.log("=".repeat(80));
+  console.log(`\n${result.summary}\n`);
+
+  if (result.missingInterventions.length > 0) {
+    console.log("-".repeat(80));
+    console.log("MISSING INTERVENTIONS — ACTION REQUIRED");
+    console.log("-".repeat(80));
+    for (const missing of result.missingInterventions) {
+      console.log(
+        `\n  ${missing.studentName} (concern ${missing.concernId})`
+      );
+      console.log(`    ${missing.suggestedAction}`);
+    }
+  }
+
+  if (result.worsened.length > 0) {
+    console.log(`\n${"-".repeat(80)}`);
+    console.log("STUDENTS WHOSE SITUATION HAS WORSENED");
+    console.log("-".repeat(80));
+    for (const w of result.worsened) {
+      console.log(`\n  ${w.studentName}`);
+      console.log(`    ${w.detail}`);
+    }
+  }
+
+  if (result.improved.length > 0) {
+    console.log(`\n${"-".repeat(80)}`);
+    console.log("STUDENTS SHOWING IMPROVEMENT");
+    console.log("-".repeat(80));
+    for (const imp of result.improved) {
+      console.log(`\n  ${imp.studentName}`);
+      console.log(`    ${imp.detail}`);
+    }
+  }
+
+  console.log(`\n${"=".repeat(80)}`);
+}
 
 function printAdvisory(advisory: ReturnType<typeof Object>) {
   const a = advisory as any;
